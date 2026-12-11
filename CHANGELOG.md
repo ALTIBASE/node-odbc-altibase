@@ -7,7 +7,7 @@ node-odbc-altibase is the Altibase fork of [node-odbc](https://github.com/IBM/no
 Each release below names the upstream node-odbc version it is based on. The upstream
 change history follows in the [node-odbc](#node-odbc) section.
 
-### [2.0.0] - Unreleased
+### [2.0.0] - 2026-12-11
 Based on upstream node-odbc 2.6.0.
 
 #### Changed
